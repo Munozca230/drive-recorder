@@ -1,0 +1,10 @@
+# Pega aqui los links de Google Drive, uno por linea.
+# Ejemplo:
+# https://drive.google.com/file/d/1ABCxyz123/view
+#
+# Puedes agregar un nombre opcional separado por | (pipe):
+# https://drive.google.com/file/d/1ABCxyz123/view | Clase 1 - Algebra
+#
+# Las lineas que empiezan con # se ignoran.
+
+

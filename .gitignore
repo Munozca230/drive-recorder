@@ -1,0 +1,8 @@
+# Grabaciones (archivos de audio/video)
+grabaciones/
+
+# Perfil de Chrome (datos de sesión del navegador)
+chrome_profile/
+
+# Claude
+.claude/
